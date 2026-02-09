@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Praise</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Aldrich&family=Pixelify+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Envelope Screen -->
+    <div id="envelope-container">
+      <img src="envelope.png" alt="Envelope" id="envelope" />
+      <p>♡ Letter for Praise ♡</p>
+
+      <div id="extras">
+        <h3>Qualities I Admire About You</h3>
+        <ul>
+          <li>.Your Radiant Smile</li>
+          <li>.Your Genuine Show Of Love</li>
+          <li>.Your Amazing Voice</li>
+        </ul>
+        <br />
+        <h3>Your singing makes my heart beat ❤️</h3>
+      </div>
+    </div>
+
+    <!-- Letter Screen (hidden until envelope is clicked) -->
+    <div id="letter-container">
+      <div class="letter-window">
+        <h1 id="letter-title">Praise Will you be my Valentine?</h1>
+
+        <img src="cat_heart.gif" class="cat" id="letter-cat" />
+
+        <div class="buttons" id="letter-buttons">
+          <img src="yes.png" class="btn yes-btn" alt="Yes" />
+
+          <div class="no-wrapper">
+            <img src="no.png" class="btn no-btn" alt="No" />
+          </div>
+        </div>
+
+        <p id="final-text" class="final-text" style="display: none">
+          <strong>You've made me so happy,I'll never take you for granted ❤️ </strong> 
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
